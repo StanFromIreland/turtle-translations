@@ -1,6 +1,6 @@
 [build-system]
 build-backend = "hatchling.build"
-requires = [ "hatchling" ]
+requires = [ "babel", "hatchling" ]
 
 [project]
 name = "turtle-translations"
@@ -21,3 +21,6 @@ classifiers = [
 ]
 urls.Issues = "https://github.com/python/turtle-translations/issues"
 urls.Source = "https://github.com/python/turtle-translations"
+
+[tool.hatch]
+build.targets.wheel.hooks.custom.path = "scripts/hook.py"
