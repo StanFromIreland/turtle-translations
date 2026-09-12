@@ -32,6 +32,7 @@ jobs:
     if: |
       github.event.repository.fork == false
       && github.event.action == 'published'
+    needs: build-package
     environment: release-pypi
     runs-on: ubuntu-latest
 

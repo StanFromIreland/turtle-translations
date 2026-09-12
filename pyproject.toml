@@ -9,13 +9,15 @@ description = "Docstring translations for the Python turtle module"
 readme = "README.md"
 license = "PSF-2.0"
 authors = [ { name = "Stan Ulbrych", email = "stan@python.org" } ]
-requires-python = ">3.15"
+requires-python = ">=3.13"
 classifiers = [
   "Development Status :: 3 - Alpha",
   "Intended Audience :: Education",
   "Operating System :: OS Independent",
   "Programming Language :: Python",
   "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
   "Topic :: Education",
   "Topic :: Software Development :: Localization",
 ]
