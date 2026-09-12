@@ -50,7 +50,7 @@ def build_template():
         ),
     )
     for key, doc in _extract_docstrings().items():
-        catalog.add(doc, context=key, auto_comments=[f"turtle.{key}"])
+        catalog.add(doc, auto_comments=[f"turtle.{key}"])
     return catalog
 
 
@@ -108,9 +108,10 @@ def cmd_update(args):
 def _load_docsdict(path):
     catalog = read_catalog(path)
     return {
-        message.context: message.string
+        comment.removeprefix("turtle."): message.string
         for message in catalog
         if message.id and message.string and not message.fuzzy
+        for comment in message.auto_comments
     }
 
 

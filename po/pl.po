@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: turtle-translations 3.16.0a0\n"
 "Report-Msgid-Bugs-To: https://github.com/python/turtle-translations/issues\n"
-"POT-Creation-Date: 2026-09-11 18:16+0100\n"
+"POT-Creation-Date: 2026-09-12 10:34+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: pl\n"
@@ -19,7 +19,6 @@ msgstr ""
 "Generated-By: Babel 2.18.0\n"
 
 #. turtle.RawTurtle
-msgctxt "RawTurtle"
 msgid ""
 "Animation part of the RawTurtle.\n"
 "Puts RawTurtle upon a TurtleScreen and provides tools for\n"
@@ -27,7 +26,6 @@ msgid ""
 msgstr ""
 
 #. turtle.Screen
-msgctxt "Screen"
 msgid ""
 "Return the singleton screen object.\n"
 "If none exists at the moment, create a new one and return it,\n"
@@ -35,7 +33,6 @@ msgid ""
 msgstr ""
 
 #. turtle.ScrolledCanvas
-msgctxt "ScrolledCanvas"
 msgid ""
 "Modeled after the scrolled canvas class from Grayons's Tkinter book.\n"
 "\n"
@@ -44,7 +41,6 @@ msgid ""
 msgstr ""
 
 #. turtle.Shape
-msgctxt "Shape"
 msgid ""
 "Data structure modeling shapes.\n"
 "\n"
@@ -54,7 +50,6 @@ msgid ""
 msgstr ""
 
 #. turtle.Terminator
-msgctxt "Terminator"
 msgid ""
 "Will be raised in TurtleScreen.update, if _RUNNING becomes False.\n"
 "\n"
@@ -63,7 +58,6 @@ msgid ""
 msgstr ""
 
 #. turtle.Turtle
-msgctxt "Turtle"
 msgid ""
 "RawTurtle auto-creating (scrolled) canvas.\n"
 "\n"
@@ -72,7 +66,6 @@ msgid ""
 msgstr ""
 
 #. turtle.Turtle.back
-msgctxt "Turtle.back"
 msgid ""
 "Move the turtle backward by distance.\n"
 "\n"
@@ -93,7 +86,6 @@ msgid ""
 msgstr ""
 
 #. turtle.Turtle.begin_fill
-msgctxt "Turtle.begin_fill"
 msgid ""
 "Called just before drawing a shape to be filled.\n"
 "\n"
@@ -107,7 +99,6 @@ msgid ""
 msgstr ""
 
 #. turtle.Turtle.begin_poly
-msgctxt "Turtle.begin_poly"
 msgid ""
 "Start recording the vertices of a polygon.\n"
 "\n"
@@ -121,7 +112,6 @@ msgid ""
 msgstr ""
 
 #. turtle.Turtle.circle
-msgctxt "Turtle.circle"
 msgid ""
 "Draw a circle with given radius.\n"
 "\n"
@@ -154,7 +144,6 @@ msgid ""
 msgstr ""
 
 #. turtle.Turtle.clear
-msgctxt "Turtle.clear"
 msgid ""
 "Delete the turtle's drawings from the screen. Do not move turtle.\n"
 "\n"
@@ -169,7 +158,6 @@ msgid ""
 msgstr ""
 
 #. turtle.Turtle.clearstamp
-msgctxt "Turtle.clearstamp"
 msgid ""
 "Delete stamp with given stampid\n"
 "\n"
@@ -184,7 +172,6 @@ msgid ""
 msgstr ""
 
 #. turtle.Turtle.clearstamps
-msgctxt "Turtle.clearstamps"
 msgid ""
 "Delete all or first/last n of turtle's stamps.\n"
 "\n"
@@ -205,7 +192,6 @@ msgid ""
 msgstr ""
 
 #. turtle.Turtle.clone
-msgctxt "Turtle.clone"
 msgid ""
 "Create and return a clone of the turtle.\n"
 "\n"
@@ -220,7 +206,6 @@ msgid ""
 msgstr ""
 
 #. turtle.Turtle.color
-msgctxt "Turtle.color"
 msgid ""
 "Return or set the pencolor and fillcolor.\n"
 "\n"
@@ -253,7 +238,6 @@ msgid ""
 msgstr ""
 
 #. turtle.Turtle.degrees
-msgctxt "Turtle.degrees"
 msgid ""
 "Set angle measurement units to degrees.\n"
 "\n"
@@ -278,7 +262,6 @@ msgid ""
 msgstr ""
 
 #. turtle.Turtle.distance
-msgctxt "Turtle.distance"
 msgid ""
 "Return the distance from the turtle to (x,y) in turtle step units.\n"
 "\n"
@@ -303,7 +286,6 @@ msgid ""
 msgstr ""
 
 #. turtle.Turtle.dot
-msgctxt "Turtle.dot"
 msgid ""
 "Draw a dot with diameter size, using color.\n"
 "\n"
@@ -320,7 +302,7 @@ msgid ""
 msgstr ""
 
 #. turtle.Turtle.down
-msgctxt "Turtle.down"
+#. turtle.Turtle.pendown
 msgid ""
 "Pull the pen down -- drawing when moving.\n"
 "\n"
@@ -333,7 +315,6 @@ msgid ""
 msgstr ""
 
 #. turtle.Turtle.end_fill
-msgctxt "Turtle.end_fill"
 msgid ""
 "Fill the shape drawn after the call begin_fill().\n"
 "\n"
@@ -347,7 +328,6 @@ msgid ""
 msgstr ""
 
 #. turtle.Turtle.end_poly
-msgctxt "Turtle.end_poly"
 msgid ""
 "Stop recording the vertices of a polygon.\n"
 "\n"
@@ -361,7 +341,6 @@ msgid ""
 msgstr ""
 
 #. turtle.Turtle.fill
-msgctxt "Turtle.fill"
 msgid ""
 "A context manager for filling a shape.\n"
 "\n"
@@ -375,7 +354,6 @@ msgid ""
 msgstr ""
 
 #. turtle.Turtle.fillcolor
-msgctxt "Turtle.fillcolor"
 msgid ""
 "Return or set the fillcolor.\n"
 "\n"
@@ -411,7 +389,6 @@ msgid ""
 msgstr ""
 
 #. turtle.Turtle.filling
-msgctxt "Turtle.filling"
 msgid ""
 "Return fillstate (True if filling, False else).\n"
 "\n"
@@ -426,7 +403,6 @@ msgid ""
 msgstr ""
 
 #. turtle.Turtle.forward
-msgctxt "Turtle.forward"
 msgid ""
 "Move the turtle forward by the specified distance.\n"
 "\n"
@@ -450,7 +426,6 @@ msgid ""
 msgstr ""
 
 #. turtle.Turtle.get_poly
-msgctxt "Turtle.get_poly"
 msgid ""
 "Return the lastly recorded polygon.\n"
 "\n"
@@ -462,7 +437,6 @@ msgid ""
 msgstr ""
 
 #. turtle.Turtle.get_shapepoly
-msgctxt "Turtle.get_shapepoly"
 msgid ""
 "Return the current shape polygon as tuple of coordinate pairs.\n"
 "\n"
@@ -477,7 +451,7 @@ msgid ""
 msgstr ""
 
 #. turtle.Turtle.getpen
-msgctxt "Turtle.getpen"
+#. turtle.Turtle.getturtle
 msgid ""
 "Return the Turtleobject itself.\n"
 "\n"
@@ -495,7 +469,6 @@ msgid ""
 msgstr ""
 
 #. turtle.Turtle.getscreen
-msgctxt "Turtle.getscreen"
 msgid ""
 "Return the TurtleScreen object, the turtle is drawing  on.\n"
 "\n"
@@ -511,26 +484,7 @@ msgid ""
 ">>> ts.bgcolor(\"pink\")\n"
 msgstr ""
 
-#. turtle.Turtle.getturtle
-msgctxt "Turtle.getturtle"
-msgid ""
-"Return the Turtleobject itself.\n"
-"\n"
-"No argument.\n"
-"\n"
-"Only reasonable use: as a function to return the 'anonymous turtle':\n"
-"\n"
-"Example:\n"
-">>> pet = getturtle()\n"
-">>> pet.fd(50)\n"
-">>> pet\n"
-"<turtle.Turtle object at 0x0187D810>\n"
-">>> turtles()\n"
-"[<turtle.Turtle object at 0x0187D810>]\n"
-msgstr ""
-
 #. turtle.Turtle.goto
-msgctxt "Turtle.goto"
 msgid ""
 "Move turtle to an absolute position.\n"
 "\n"
@@ -563,7 +517,6 @@ msgid ""
 msgstr ""
 
 #. turtle.Turtle.heading
-msgctxt "Turtle.heading"
 msgid ""
 "Return the turtle's current heading.\n"
 "\n"
@@ -576,7 +529,6 @@ msgid ""
 msgstr ""
 
 #. turtle.Turtle.hideturtle
-msgctxt "Turtle.hideturtle"
 msgid ""
 "Makes the turtle invisible.\n"
 "\n"
@@ -593,7 +545,6 @@ msgid ""
 msgstr ""
 
 #. turtle.Turtle.home
-msgctxt "Turtle.home"
 msgid ""
 "Move turtle to the origin - coordinates (0,0).\n"
 "\n"
@@ -607,7 +558,6 @@ msgid ""
 msgstr ""
 
 #. turtle.Turtle.isdown
-msgctxt "Turtle.isdown"
 msgid ""
 "Return True if pen is down, False if it's up.\n"
 "\n"
@@ -623,7 +573,6 @@ msgid ""
 msgstr ""
 
 #. turtle.Turtle.isvisible
-msgctxt "Turtle.isvisible"
 msgid ""
 "Return True if the Turtle is shown, False if it's hidden.\n"
 "\n"
@@ -636,7 +585,6 @@ msgid ""
 msgstr ""
 
 #. turtle.Turtle.left
-msgctxt "Turtle.left"
 msgid ""
 "Turn turtle left by angle units.\n"
 "\n"
@@ -658,7 +606,6 @@ msgid ""
 msgstr ""
 
 #. turtle.Turtle.onclick
-msgctxt "Turtle.onclick"
 msgid ""
 "Bind fun to mouse-click event on this turtle on canvas.\n"
 "\n"
@@ -679,7 +626,6 @@ msgid ""
 msgstr ""
 
 #. turtle.Turtle.ondrag
-msgctxt "Turtle.ondrag"
 msgid ""
 "Bind fun to mouse-move event on this turtle on canvas.\n"
 "\n"
@@ -700,7 +646,6 @@ msgid ""
 msgstr ""
 
 #. turtle.Turtle.onrelease
-msgctxt "Turtle.onrelease"
 msgid ""
 "Bind fun to mouse-button-release event on this turtle on canvas.\n"
 "\n"
@@ -726,7 +671,6 @@ msgstr ""
 
 #. turtle.Turtle.pen
 #, python-brace-format
-msgctxt "Turtle.pen"
 msgid ""
 "Return or set the pen's attributes.\n"
 "\n"
@@ -776,7 +720,6 @@ msgid ""
 msgstr ""
 
 #. turtle.Turtle.pencolor
-msgctxt "Turtle.pencolor"
 msgid ""
 "Return or set the pencolor.\n"
 "\n"
@@ -811,21 +754,7 @@ msgid ""
 "(50.0, 193.0, 143.0)\n"
 msgstr ""
 
-#. turtle.Turtle.pendown
-msgctxt "Turtle.pendown"
-msgid ""
-"Pull the pen down -- drawing when moving.\n"
-"\n"
-"Aliases: pendown | pd | down\n"
-"\n"
-"No argument.\n"
-"\n"
-"Example (for a Turtle instance named turtle):\n"
-">>> turtle.pendown()\n"
-msgstr ""
-
 #. turtle.Turtle.pensize
-msgctxt "Turtle.pensize"
 msgid ""
 "Set or return the line thickness.\n"
 "\n"
@@ -846,7 +775,6 @@ msgid ""
 msgstr ""
 
 #. turtle.Turtle.penup
-msgctxt "Turtle.penup"
 msgid ""
 "Pull the pen up -- no drawing when moving.\n"
 "\n"
@@ -859,7 +787,6 @@ msgid ""
 msgstr ""
 
 #. turtle.Turtle.poly
-msgctxt "Turtle.poly"
 msgid ""
 "A context manager for recording the vertices of a polygon.\n"
 "\n"
@@ -876,7 +803,6 @@ msgid ""
 msgstr ""
 
 #. turtle.Turtle.position
-msgctxt "Turtle.position"
 msgid ""
 "Return the turtle's current location (x,y), as a Vec2D-vector.\n"
 "\n"
@@ -890,7 +816,6 @@ msgid ""
 msgstr ""
 
 #. turtle.Turtle.radians
-msgctxt "Turtle.radians"
 msgid ""
 "Set the angle measurement units to radians.\n"
 "\n"
@@ -905,7 +830,6 @@ msgid ""
 msgstr ""
 
 #. turtle.Turtle.reset
-msgctxt "Turtle.reset"
 msgid ""
 "Delete the turtle's drawings and restore its default values.\n"
 "\n"
@@ -927,7 +851,6 @@ msgid ""
 msgstr ""
 
 #. turtle.Turtle.resizemode
-msgctxt "Turtle.resizemode"
 msgid ""
 "Set resizemode to one of the values: \"auto\", \"user\", \"noresize\".\n"
 "\n"
@@ -952,7 +875,6 @@ msgid ""
 msgstr ""
 
 #. turtle.Turtle.right
-msgctxt "Turtle.right"
 msgid ""
 "Turn turtle right by angle units.\n"
 "\n"
@@ -974,7 +896,6 @@ msgid ""
 msgstr ""
 
 #. turtle.Turtle.setheading
-msgctxt "Turtle.setheading"
 msgid ""
 "Set the orientation of the turtle to to_angle.\n"
 "\n"
@@ -1000,7 +921,6 @@ msgid ""
 msgstr ""
 
 #. turtle.Turtle.setundobuffer
-msgctxt "Turtle.setundobuffer"
 msgid ""
 "Set or disable undobuffer.\n"
 "\n"
@@ -1017,7 +937,6 @@ msgid ""
 msgstr ""
 
 #. turtle.Turtle.setx
-msgctxt "Turtle.setx"
 msgid ""
 "Set the turtle's first coordinate to x\n"
 "\n"
@@ -1036,7 +955,6 @@ msgid ""
 msgstr ""
 
 #. turtle.Turtle.sety
-msgctxt "Turtle.sety"
 msgid ""
 "Set the turtle's second coordinate to y\n"
 "\n"
@@ -1055,7 +973,6 @@ msgid ""
 msgstr ""
 
 #. turtle.Turtle.shape
-msgctxt "Turtle.shape"
 msgid ""
 "Set turtle shape to shape with given name / return current shapename.\n"
 "\n"
@@ -1078,7 +995,6 @@ msgid ""
 msgstr ""
 
 #. turtle.Turtle.shapesize
-msgctxt "Turtle.shapesize"
 msgid ""
 "Set/return turtle's stretchfactors/outline. Set resizemode to \"user\".\n"
 "\n"
@@ -1102,7 +1018,6 @@ msgid ""
 msgstr ""
 
 #. turtle.Turtle.shapetransform
-msgctxt "Turtle.shapetransform"
 msgid ""
 "Set or return the current transformation matrix of the turtle shape.\n"
 "\n"
@@ -1125,7 +1040,6 @@ msgid ""
 msgstr ""
 
 #. turtle.Turtle.shearfactor
-msgctxt "Turtle.shearfactor"
 msgid ""
 "Set or return the current shearfactor.\n"
 "\n"
@@ -1147,7 +1061,6 @@ msgid ""
 msgstr ""
 
 #. turtle.Turtle.showturtle
-msgctxt "Turtle.showturtle"
 msgid ""
 "Makes the turtle visible.\n"
 "\n"
@@ -1161,7 +1074,6 @@ msgid ""
 msgstr ""
 
 #. turtle.Turtle.speed
-msgctxt "Turtle.speed"
 msgid ""
 "Return or set the turtle's speed.\n"
 "\n"
@@ -1191,7 +1103,6 @@ msgid ""
 msgstr ""
 
 #. turtle.Turtle.stamp
-msgctxt "Turtle.stamp"
 msgid ""
 "Stamp a copy of the turtleshape onto the canvas and return its id.\n"
 "\n"
@@ -1209,7 +1120,6 @@ msgid ""
 msgstr ""
 
 #. turtle.Turtle.teleport
-msgctxt "Turtle.teleport"
 msgid ""
 "Instantly move turtle to an absolute position.\n"
 "\n"
@@ -1247,7 +1157,6 @@ msgid ""
 msgstr ""
 
 #. turtle.Turtle.tilt
-msgctxt "Turtle.tilt"
 msgid ""
 "Rotate the turtleshape by angle.\n"
 "\n"
@@ -1267,7 +1176,6 @@ msgid ""
 msgstr ""
 
 #. turtle.Turtle.tiltangle
-msgctxt "Turtle.tiltangle"
 msgid ""
 "Set or return the current tilt-angle.\n"
 "\n"
@@ -1298,7 +1206,6 @@ msgid ""
 msgstr ""
 
 #. turtle.Turtle.towards
-msgctxt "Turtle.towards"
 msgid ""
 "Return the angle of the line from the turtle's position to (x, y).\n"
 "\n"
@@ -1323,7 +1230,6 @@ msgid ""
 msgstr ""
 
 #. turtle.Turtle.undo
-msgctxt "Turtle.undo"
 msgid ""
 "undo (repeatedly) the last turtle action.\n"
 "\n"
@@ -1343,7 +1249,6 @@ msgid ""
 msgstr ""
 
 #. turtle.Turtle.undobufferentries
-msgctxt "Turtle.undobufferentries"
 msgid ""
 "Return count of entries in the undobuffer.\n"
 "\n"
@@ -1355,7 +1260,6 @@ msgid ""
 msgstr ""
 
 #. turtle.Turtle.write
-msgctxt "Turtle.write"
 msgid ""
 "Write text at the current turtle position.\n"
 "\n"
@@ -1377,7 +1281,6 @@ msgid ""
 msgstr ""
 
 #. turtle.Turtle.xcor
-msgctxt "Turtle.xcor"
 msgid ""
 "Return the turtle's x coordinate.\n"
 "\n"
@@ -1392,7 +1295,6 @@ msgid ""
 msgstr ""
 
 #. turtle.Turtle.ycor
-msgctxt "Turtle.ycor"
 msgid ""
 "Return the turtle's y coordinate\n"
 "---\n"
@@ -1407,7 +1309,6 @@ msgid ""
 msgstr ""
 
 #. turtle.TurtleScreen
-msgctxt "TurtleScreen"
 msgid ""
 "Provides screen oriented methods like bgcolor etc.\n"
 "\n"
@@ -1417,7 +1318,6 @@ msgid ""
 msgstr ""
 
 #. turtle.Vec2D
-msgctxt "Vec2D"
 msgid ""
 "A 2 dimensional vector class, used as a helper class\n"
 "for implementing turtle graphics.\n"
@@ -1434,7 +1334,6 @@ msgid ""
 msgstr ""
 
 #. turtle._Screen.bgcolor
-msgctxt "_Screen.bgcolor"
 msgid ""
 "Set or return backgroundcolor of the TurtleScreen.\n"
 "\n"
@@ -1467,7 +1366,6 @@ msgid ""
 msgstr ""
 
 #. turtle._Screen.bgpic
-msgctxt "_Screen.bgpic"
 msgid ""
 "Set background image or return name of current backgroundimage.\n"
 "\n"
@@ -1487,7 +1385,6 @@ msgid ""
 msgstr ""
 
 #. turtle._Screen.bye
-msgctxt "_Screen.bye"
 msgid ""
 "Shut the turtlegraphics window.\n"
 "\n"
@@ -1496,7 +1393,6 @@ msgid ""
 msgstr ""
 
 #. turtle._Screen.clearscreen
-msgctxt "_Screen.clearscreen"
 msgid ""
 "Delete all drawings and all turtles from the TurtleScreen.\n"
 "\n"
@@ -1512,7 +1408,6 @@ msgid ""
 msgstr ""
 
 #. turtle._Screen.colormode
-msgctxt "_Screen.colormode"
 msgid ""
 "Return the colormode or set it to 1.0 or 255.\n"
 "\n"
@@ -1529,7 +1424,6 @@ msgid ""
 msgstr ""
 
 #. turtle._Screen.delay
-msgctxt "_Screen.delay"
 msgid ""
 "Return or set the drawing delay in milliseconds.\n"
 "\n"
@@ -1543,7 +1437,6 @@ msgid ""
 msgstr ""
 
 #. turtle._Screen.exitonclick
-msgctxt "_Screen.exitonclick"
 msgid ""
 "Go into mainloop until the mouse is clicked.\n"
 "\n"
@@ -1565,7 +1458,6 @@ msgid ""
 msgstr ""
 
 #. turtle._Screen.getcanvas
-msgctxt "_Screen.getcanvas"
 msgid ""
 "Return the Canvas of this TurtleScreen.\n"
 "\n"
@@ -1578,7 +1470,6 @@ msgid ""
 msgstr ""
 
 #. turtle._Screen.getshapes
-msgctxt "_Screen.getshapes"
 msgid ""
 "Return a list of names of all currently available turtle shapes.\n"
 "\n"
@@ -1590,7 +1481,6 @@ msgid ""
 msgstr ""
 
 #. turtle._Screen.listen
-msgctxt "_Screen.listen"
 msgid ""
 "Set focus on TurtleScreen (in order to collect key-events)\n"
 "\n"
@@ -1603,7 +1493,6 @@ msgid ""
 msgstr ""
 
 #. turtle._Screen.mainloop
-msgctxt "_Screen.mainloop"
 msgid ""
 "Starts event loop - calling Tkinter's mainloop function.\n"
 "\n"
@@ -1619,7 +1508,6 @@ msgid ""
 msgstr ""
 
 #. turtle._Screen.mode
-msgctxt "_Screen.mode"
 msgid ""
 "Set turtle-mode ('standard', 'logo' or 'world') and perform reset.\n"
 "\n"
@@ -1644,7 +1532,6 @@ msgid ""
 msgstr ""
 
 #. turtle._Screen.no_animation
-msgctxt "_Screen.no_animation"
 msgid ""
 "Temporarily turn off auto-updating the screen.\n"
 "\n"
@@ -1659,7 +1546,6 @@ msgid ""
 msgstr ""
 
 #. turtle._Screen.numinput
-msgctxt "_Screen.numinput"
 msgid ""
 "Pop up a dialog window for input of a number.\n"
 "\n"
@@ -1680,7 +1566,7 @@ msgid ""
 msgstr ""
 
 #. turtle._Screen.onkey
-msgctxt "_Screen.onkey"
+#. turtle._Screen.onkeyrelease
 msgid ""
 "Bind fun to key-release event of key.\n"
 "\n"
@@ -1706,7 +1592,6 @@ msgid ""
 msgstr ""
 
 #. turtle._Screen.onkeypress
-msgctxt "_Screen.onkeypress"
 msgid ""
 "Bind fun to key-press event of key if key is given,\n"
 "or to any key-press-event if no key is given.\n"
@@ -1733,34 +1618,7 @@ msgid ""
 "consequently drawing a hexagon.\n"
 msgstr ""
 
-#. turtle._Screen.onkeyrelease
-msgctxt "_Screen.onkeyrelease"
-msgid ""
-"Bind fun to key-release event of key.\n"
-"\n"
-"Arguments:\n"
-"fun -- a function with no arguments\n"
-"key -- a string: key (e.g. \"a\") or key-symbol (e.g. \"space\")\n"
-"\n"
-"In order to be able to register key-events, TurtleScreen\n"
-"must have focus. (See method listen.)\n"
-"\n"
-"Example (for a TurtleScreen instance named screen):\n"
-"\n"
-">>> def f():\n"
-"...     fd(50)\n"
-"...     lt(60)\n"
-"...\n"
-">>> screen.onkey(f, \"Up\")\n"
-">>> screen.listen()\n"
-"\n"
-"Subsequently the turtle can be moved by repeatedly pressing\n"
-"the up-arrow key, consequently drawing a hexagon\n"
-"\n"
-msgstr ""
-
 #. turtle._Screen.onscreenclick
-msgctxt "_Screen.onscreenclick"
 msgid ""
 "Bind fun to mouse-click event on canvas.\n"
 "\n"
@@ -1778,7 +1636,6 @@ msgid ""
 msgstr ""
 
 #. turtle._Screen.ontimer
-msgctxt "_Screen.ontimer"
 msgid ""
 "Install a timer, which calls fun after t milliseconds.\n"
 "\n"
@@ -1800,7 +1657,6 @@ msgid ""
 msgstr ""
 
 #. turtle._Screen.register_shape
-msgctxt "_Screen.register_shape"
 msgid ""
 "Adds a turtle shape to TurtleScreen's shapelist.\n"
 "\n"
@@ -1830,7 +1686,6 @@ msgid ""
 msgstr ""
 
 #. turtle._Screen.resetscreen
-msgctxt "_Screen.resetscreen"
 msgid ""
 "Reset all Turtles on the Screen to their initial state.\n"
 "\n"
@@ -1841,7 +1696,6 @@ msgid ""
 msgstr ""
 
 #. turtle._Screen.save
-msgctxt "_Screen.save"
 msgid ""
 "Save the drawing as a PostScript file\n"
 "\n"
@@ -1857,7 +1711,6 @@ msgid ""
 msgstr ""
 
 #. turtle._Screen.screensize
-msgctxt "_Screen.screensize"
 msgid ""
 "Resize the canvas the turtles are drawing on.\n"
 "\n"
@@ -1878,7 +1731,6 @@ msgstr ""
 
 #. turtle._Screen.setup
 #, python-format
-msgctxt "_Screen.setup"
 msgid ""
 "Set the size and position of the main window.\n"
 "\n"
@@ -1905,7 +1757,6 @@ msgid ""
 msgstr ""
 
 #. turtle._Screen.setworldcoordinates
-msgctxt "_Screen.setworldcoordinates"
 msgid ""
 "Set up a user defined coordinate-system.\n"
 "\n"
@@ -1930,7 +1781,6 @@ msgid ""
 msgstr ""
 
 #. turtle._Screen.textinput
-msgctxt "_Screen.textinput"
 msgid ""
 "Pop up a dialog window for input of a string.\n"
 "\n"
@@ -1946,7 +1796,6 @@ msgid ""
 msgstr ""
 
 #. turtle._Screen.title
-msgctxt "_Screen.title"
 msgid ""
 "Set title of turtle-window\n"
 "\n"
@@ -1962,7 +1811,6 @@ msgid ""
 msgstr ""
 
 #. turtle._Screen.tracer
-msgctxt "_Screen.tracer"
 msgid ""
 "Turns turtle animation on/off and set delay for update drawings.\n"
 "\n"
@@ -1984,7 +1832,6 @@ msgid ""
 msgstr ""
 
 #. turtle._Screen.turtles
-msgctxt "_Screen.turtles"
 msgid ""
 "Return the list of turtles on the screen.\n"
 "\n"
@@ -1994,14 +1841,12 @@ msgid ""
 msgstr ""
 
 #. turtle._Screen.update
-msgctxt "_Screen.update"
 msgid ""
 "Perform a TurtleScreen update.\n"
 "        "
 msgstr ""
 
 #. turtle._Screen.window_height
-msgctxt "_Screen.window_height"
 msgid ""
 "Return the height of the turtle window.\n"
 "\n"
@@ -2011,7 +1856,6 @@ msgid ""
 msgstr ""
 
 #. turtle._Screen.window_width
-msgctxt "_Screen.window_width"
 msgid ""
 "Return the width of the turtle window.\n"
 "\n"
@@ -2021,7 +1865,6 @@ msgid ""
 msgstr ""
 
 #. turtle.write_docstringdict
-msgctxt "write_docstringdict"
 msgid ""
 "Create and write docstring-dictionary to file.\n"
 "\n"
